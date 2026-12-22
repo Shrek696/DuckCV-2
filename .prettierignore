@@ -1,0 +1,10 @@
+dist
+target
+web/vendor
+web/data/fontsource-catalog.json
+assets
+licenses
+THIRD_PARTY.md
+output
+.agent
+package-lock.json

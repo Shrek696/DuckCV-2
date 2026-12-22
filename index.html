@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https://cdn.jsdelivr.net https://huggingface.co https://*.hf.co; font-src 'self'; img-src 'self' blob: data:; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Design your own CV and download it as a PDF. Free, no account, and your text stays on your device."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="DuckCV: design your own CV" />
+    <meta
+      property="og:description"
+      content="12 templates, 30 fonts and a real PDF. Free, and your text stays on your device."
+    />
+    <meta property="og:image" content="https://shrek696.github.io/DuckCV/docs/screenshots/start.png" />
+    <title>DuckCV: design your own CV, completely free</title>
+    <link rel="icon" href="./assets/duck.png" type="image/png" />
+    <link rel="preload" href="./assets/inter-ui.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./web/ui/styles.css" />
+    <script type="module" src="./web/ui/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" id="home" href="./" aria-label="DuckCV, all templates"
+        ><img src="./assets/duck.png" alt="" width="46" height="38" /><span>Duck<b>CV</b></span></a
+      >
+      <div class="tools" id="editor-tools" hidden>
+        <div class="row">
+          <button type="button" class="btn" id="undo" title="Undo (Ctrl+Z)">Undo</button>
+          <button type="button" class="btn" id="redo" title="Redo (Ctrl+Y)">Redo</button>
+        </div>
+        <div class="row">
+          <button type="button" class="btn quiet" id="privacy">Privacy</button>
+          <button type="button" class="btn" id="open">Open file</button>
+          <button type="button" class="btn" id="save" title="Save a file you can open again (Ctrl+S)">Save file</button>
+          <button type="button" class="btn primary" id="download">Download PDF</button>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="start" class="start" aria-label="Start"></section>
+      <section id="editor" class="editor" aria-label="Editor" data-show="content" hidden>
+        <div class="pane-switch" role="group" aria-label="Show">
+          <button type="button" data-pane="content" aria-pressed="true">Content</button>
+          <button type="button" data-pane="preview" aria-pressed="false">Preview</button>
+          <button type="button" data-pane="design" aria-pressed="false">Design</button>
+        </div>
+        <div id="content" class="pane pane-content"></div>
+        <div id="preview" class="pane pane-preview"></div>
+        <div class="pane pane-design">
+          <div class="tabs" id="design-tabs" role="tablist" aria-label="Design tools">
+            <button type="button" role="tab" id="tab-design" aria-controls="design" aria-selected="true">Design</button>
+            <button type="button" role="tab" id="tab-agent" aria-controls="agent" aria-selected="false" tabindex="-1">
+              Design agent
+            </button>
+          </div>
+          <div id="design" class="tab-panel" role="tabpanel" aria-labelledby="tab-design"></div>
+          <div id="agent" class="tab-panel" role="tabpanel" aria-labelledby="tab-agent" hidden></div>
+        </div>
+      </section>
+      <noscript><p class="noscript">DuckCV makes your CV inside your browser, so it needs JavaScript.</p></noscript>
+    </main>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

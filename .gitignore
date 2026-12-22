@@ -1,0 +1,13 @@
+.agent/
+/.local/
+/node_modules/
+/target/
+/dist/
+/web/vendor/
+/output/
+/tmp/
+/test-results/
+.env*
+*.log
+.DS_Store
+Thumbs.db

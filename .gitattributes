@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ttf binary
+*.woff2 binary
+*.webp binary
+*.png binary
+/licenses/** -text
+/assets/fonts/licenses/** -text
