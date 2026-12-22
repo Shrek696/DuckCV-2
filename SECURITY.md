@@ -4,7 +4,7 @@
 
 Please do not open a public issue for a security or privacy problem.
 
-1. Go to the [Security tab](https://github.com/Shrek696/DuckCV/security) of this repository.
+1. Go to the [Security tab](https://github.com/Shrek696/DuckCV-2/security) of this repository.
 2. Press **Report a vulnerability**.
 3. Describe what happens, how to repeat it, and which browser you use.
 
@@ -19,4 +19,4 @@ DuckCV is a hobby project, so there is no promised response time and no reward.
 - **Delete everything** leaving something behind
 - Requests to other servers without a click
 
-Only the version at <https://shrek696.github.io/DuckCV/> is supported.
+Only the version at <https://shrek696.github.io/DuckCV-2/> is supported.

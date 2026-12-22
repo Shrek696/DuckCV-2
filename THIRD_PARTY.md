@@ -3,7 +3,7 @@
 DuckCV's own code, text, icons and CV templates are original and use the [MIT License](LICENSE).
 Everything else is listed here with its source and license. The full license texts are in
 [licenses](licenses), [assets/fonts/licenses](assets/fonts/licenses) and, for the Rust crates, in
-`THIRD_PARTY_NOTICES.txt` on the [website](https://shrek696.github.io/DuckCV/THIRD_PARTY_NOTICES.txt).
+`THIRD_PARTY_NOTICES.txt` on the [website](https://shrek696.github.io/DuckCV-2/THIRD_PARTY_NOTICES.txt).
 
 This file is written by `node scripts/notices.js`. None of these projects endorse DuckCV.
 

@@ -52,7 +52,7 @@ export const showLicenses = () =>
       {},
       h("li", {}, link("./THIRD_PARTY.md", "Everything DuckCV uses, with sources")),
       h("li", {}, link("./THIRD_PARTY_NOTICES.txt", "Full license texts")),
-      h("li", {}, link("https://github.com/Shrek696/DuckCV", "Source code on GitHub")),
+      h("li", {}, link("https://github.com/Shrek696/DuckCV-2", "Source code on GitHub")),
     ),
     p("CVs you make are yours. DuckCV adds no watermark."),
   ]);

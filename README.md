@@ -5,7 +5,7 @@
 <h1 align="center">DuckCV</h1>
 
 <p align="center">Design your own CV. Completely free.</p>
-<p align="center"><a href="https://shrek696.github.io/DuckCV/"><strong>Open DuckCV</strong></a></p>
+<p align="center"><a href="https://shrek696.github.io/DuckCV-2/"><strong>Open DuckCV</strong></a></p>
 
 ![The start page with 12 CV templates](docs/screenshots/start.png)
 
@@ -79,8 +79,8 @@ Your work is saved in your browser. **Delete everything** removes the CV, photo,
 You need [Node.js](https://nodejs.org/) 24 or later, [Rust](https://rustup.rs/) 1.100.1 with the `wasm32-unknown-unknown` target, and [wasm-bindgen](https://github.com/wasm-bindgen/wasm-bindgen/releases/tag/0.2.130) 0.2.130.
 
 ```sh
-git clone https://github.com/Shrek696/DuckCV.git
-cd DuckCV
+git clone https://github.com/Shrek696/DuckCV-2.git
+cd DuckCV-2
 npm ci --ignore-scripts
 npm run build
 npm start -- dist
@@ -119,4 +119,4 @@ Found a security or privacy problem? Please [report it privately](SECURITY.md).
 
 DuckCV's own code and templates use the [MIT License](LICENSE). Fonts, libraries and the AI model have their own open licenses, all listed in [THIRD_PARTY.md](THIRD_PARTY.md). The CVs you make are yours.
 
-DuckCV is a sibling of [DuckPDF](https://github.com/Shrek696/DuckPDF), free PDF tools that also run in your browser.
+There is also [another version of DuckCV](https://github.com/Shrek696/DuckCV), built separately from the same idea. The two do not share saved CVs. DuckCV is a sibling of [DuckPDF](https://github.com/Shrek696/DuckPDF), free PDF tools that also run in your browser.

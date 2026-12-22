@@ -77,7 +77,7 @@ export function createStart(container, { hasDraft, onContinue, onOpenFile, onPic
           { "aria-label": "About" },
           button("Privacy", showPrivacy, { class: "link" }),
           button("Licenses", showLicenses, { class: "link" }),
-          h("a", { href: "https://github.com/Shrek696/DuckCV" }, "GitHub"),
+          h("a", { href: "https://github.com/Shrek696/DuckCV-2" }, "GitHub"),
           h("a", { href: "https://shrek696.github.io/DuckPDF/" }, "DuckPDF"),
         ),
       ),

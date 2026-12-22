@@ -21,7 +21,7 @@ const SAVE_DELAY_MS = 300;
 const RENDER_DELAY_MS = 120;
 
 const $ = (id) => document.getElementById(id);
-const tabs = "BroadcastChannel" in self ? new BroadcastChannel("duckcv") : null;
+const tabs = "BroadcastChannel" in self ? new BroadcastChannel("duckcv-2") : null;
 
 const store = createStore({ content: emptyContent(), design: startingDesign() });
 const preview = createPreview($("preview"));

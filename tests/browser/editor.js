@@ -244,7 +244,7 @@ await run("editor", {
       "assets/fonts/karla/upright.ttf",
     );
     await settled(page);
-    await page.evaluate(() => caches.open("duckcv-model").then((cache) => cache.put("./x", new Response("x"))));
+    await page.evaluate(() => caches.open("duckcv-2-model").then((cache) => cache.put("./x", new Response("x"))));
     await page.evaluate(() => localStorage.setItem("another-site-on-this-address", "keep"));
     await page.getByRole("button", { name: "Delete everything" }).click();
     await page.locator("dialog").getByRole("button", { name: "Delete everything" }).click();

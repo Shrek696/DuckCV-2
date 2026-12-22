@@ -1,8 +1,8 @@
 // Everything DuckCV saves on the device: the current CV and extra fonts in IndexedDB, and the
 // optional AI model in Cache Storage. Nothing here talks to a server.
 
-const DB_NAME = "duckcv-local";
-export const MODEL_CACHE = "duckcv-model";
+const DB_NAME = "duckcv-2";
+export const MODEL_CACHE = "duckcv-2-model";
 
 let opening = null;
 
